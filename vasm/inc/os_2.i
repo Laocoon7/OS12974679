@@ -1,11 +1,9 @@
 TBL_DTC_DESCRIPTOR_CONFIG                                   equ $0007CD6A
-JUMP_TABLE_PWM_CHANNEL_DISPATCH                             equ $0007D86A
 TBL_THROTTLE_COMPRESSIBLE_FLOW                              equ $0007DCE6
 TBL_ECT_ADC_TO_CELSIUS_LOW_RANGE                            equ $0007EBE0
 TBL_ECT_ADC_TO_CELSIUS_HIGH_RANGE                           equ $0007EC02
 CAL_TCS_TPU_CHANNEL_PIN_PATTERN_A                           equ $0007F562
 CAL_TCS_TPU_CHANNEL_PIN_PATTERN_B                           equ $0007F566
-JUMP_TABLE_SPARK_CYLINDER_SLICING                           equ $0007F58A
 CAL_QSPI_SECONDARY_DEVICE_SPCR1_CONFIG                      equ $0007F814
 CAL_QSPI_SECONDARY_DEVICE_SPCR2_CONFIG                      equ $0007F816
 CAL_QSPI_SECONDARY_DEVICE_COMMAND_0                         equ $0007F818
@@ -24,7 +22,6 @@ CAL_QSPI_PWM_BANK_C_COMMAND_LAST                            equ $0007F827
 CAL_QSPI_KNOCK_FILTER_COMMAND_CONT                          equ $0007F828
 CAL_QSPI_KNOCK_FILTER_COMMAND_LAST                          equ $0007F829
 CAL_QSPI_DIAGNOSTIC_POLL_TRANSMIT_WORD                      equ $0007F82A
-JUMP_TABLE_PCM_STATUS_STATE_MACHINE                         equ $0007F8C2
 PTR_TBL_TRANS_PI_SETPOINT_MAPS                              equ $0007F92A
 CAL_CPU_LOAD_REFERENCE_COUNT_PTR                            equ $0007F932
 CAL_CPU_LOAD_SAMPLE_INTERVAL_TICKS                          equ $0007F936
