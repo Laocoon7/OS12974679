@@ -1,0 +1,13 @@
+# Ghidra project files and database folders
+*.gpr
+*.rep/
+
+# Ghidra lock and backup files
+*.lock
+*.lock~
+*.bak
+
+# vasm temp/build and buildable outputs
+/vasm/build
+/vasm/output/*
+!/vasm/output/.gitkeep

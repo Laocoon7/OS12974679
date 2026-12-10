@@ -1,0 +1,5 @@
+{
+    "amiga-assembly.binDir": "vasm/bin",
+    "amiga-assembly.tmpDir": "vasm/build",
+    "amiga-assembly.buildDir": "vasm/build"
+}
