@@ -11,3 +11,5 @@
 /vasm/build
 /vasm/output/*
 !/vasm/output/.gitkeep
+
+.personal
